@@ -1,0 +1,4 @@
+*.pbix.tmp
+~$*
+*.zip
+dados_brutos_pesados/
